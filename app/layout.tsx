@@ -46,6 +46,11 @@ export const metadata: Metadata = {
     "গীতামাহাত্ম্য",
     "Bhagavad Gita Bangla",
   ],
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "black-translucent",
+    title: "বাংলা গীতা",
+  },
   openGraph: {
     title: "শ্রীমদ্ভগবদ্গীতা | বাংলা গীতা",
     description:
