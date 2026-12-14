@@ -1,0 +1,102 @@
+<!-- Chapter 18: Moksha Sanyasa Yoga -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d24"/>
+      <stop offset="50%" stop-color="#17194a"/>
+      <stop offset="100%" stop-color="#0b1026"/>
+    </linearGradient>
+    <radialGradient id="auraGold" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#d97706" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#090d24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="softGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <circle cx="83" cy="54" r="0.9" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="280" cy="167" r="1.6" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="477" cy="280" r="2.3" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="674" cy="393" r="0.9" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="871" cy="66" r="1.6" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="1068" cy="179" r="2.3" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="45" cy="292" r="0.9" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="242" cy="405" r="1.6" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="439" cy="78" r="2.3" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="636" cy="191" r="0.9" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="833" cy="304" r="1.6" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="1030" cy="417" r="2.3" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="1227" cy="90" r="0.9" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="204" cy="203" r="1.6" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="401" cy="316" r="2.3" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="598" cy="429" r="0.9" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="795" cy="102" r="1.6" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="992" cy="215" r="2.3" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="1189" cy="328" r="0.9" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="166" cy="441" r="1.6" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="363" cy="114" r="2.3" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="560" cy="227" r="0.9" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="757" cy="340" r="1.6" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="954" cy="453" r="2.3" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="1151" cy="126" r="0.9" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="128" cy="239" r="1.6" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="325" cy="352" r="2.3" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="522" cy="25" r="0.9" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="719" cy="138" r="1.6" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="916" cy="251" r="2.3" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="1113" cy="364" r="0.9" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="90" cy="37" r="1.6" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="287" cy="150" r="2.3" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="484" cy="263" r="0.9" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="681" cy="376" r="1.6" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="878" cy="49" r="2.3" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="1075" cy="162" r="0.9" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="52" cy="275" r="1.6" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="249" cy="388" r="2.3" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="446" cy="61" r="0.9" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="643" cy="174" r="1.6" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="840" cy="287" r="2.3" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="640" cy="360" r="360" fill="url(#auraGold)"/>
+  <!-- Triumphant sunrise rays of Moksha -->
+  <g stroke="#fde68a" opacity="0.45">
+    <line x1="640" y1="460" x2="127.9" y2="383.6" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="151.4" y2="309.5" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="189.7" y2="240.0" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="241.7" y2="177.2" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="305.8" y2="122.9" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="380.0" y2="78.9" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="462.1" y2="46.5" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="549.7" y2="26.7" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="640.0" y2="20.0" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="730.3" y2="26.7" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="817.9" y2="46.5" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="900.0" y2="78.9" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="974.2" y2="122.9" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="1038.3" y2="177.2" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="1090.3" y2="240.0" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="1128.6" y2="309.5" stroke-width="2.5"/>
+    <line x1="640" y1="460" x2="1152.1" y2="383.6" stroke-width="2.5"/>
+  </g>
+  <circle cx="640" cy="450" r="145" fill="url(#goldGrad)" filter="url(#glow)"/>
+  <circle cx="640" cy="450" r="95" fill="#fef3c7" opacity="0.92"/>
+  <!-- Sacred Chariot Wheel & Horizon -->
+  <g transform="translate(640,450)" stroke="#78350f" fill="none" opacity="0.65">
+    <circle cx="0" cy="0" r="120" stroke-width="5"/>
+    <line x1="0" y1="0" x2="120.0" y2="0.0" stroke-width="3"/><line x1="0" y1="0" x2="103.9" y2="60.0" stroke-width="3"/><line x1="0" y1="0" x2="60.0" y2="103.9" stroke-width="3"/><line x1="0" y1="0" x2="0.0" y2="120.0" stroke-width="3"/><line x1="0" y1="0" x2="-60.0" y2="103.9" stroke-width="3"/><line x1="0" y1="0" x2="-103.9" y2="60.0" stroke-width="3"/><line x1="0" y1="0" x2="-120.0" y2="0.0" stroke-width="3"/><line x1="0" y1="0" x2="-103.9" y2="-60.0" stroke-width="3"/><line x1="0" y1="0" x2="-60.0" y2="-103.9" stroke-width="3"/><line x1="0" y1="0" x2="-0.0" y2="-120.0" stroke-width="3"/><line x1="0" y1="0" x2="60.0" y2="-103.9" stroke-width="3"/><line x1="0" y1="0" x2="103.9" y2="-60.0" stroke-width="3"/>
+  </g>
+  <path d="M0,535 Q320,490 640,520 T1280,505 L1280,720 L0,720 Z" fill="#070a1c"/>
+</svg>

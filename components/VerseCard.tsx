@@ -1,5 +1,7 @@
+import Image from "next/image";
 import { DataProps } from "@/types/data";
 import { toBanglaDigits } from "@/lib/format";
+import { getChapterImageSrc } from "@/lib/chapterImages";
 
 export default function VerseCard({
   currentSlide,
@@ -13,6 +15,9 @@ export default function VerseCard({
   const sanskritText =
     currentSlide.verses_sanskrit ?? currentSlide.nobility_sanskrit;
   const banglaText = currentSlide.verses_bangla ?? currentSlide.nobility_bangla;
+  const chapterImgSrc = isChapterIntro
+    ? getChapterImageSrc(currentSlide.chapter)
+    : null;
 
   const badgePrimary = isNobility
     ? "গীতামাহাত্ম্য"
@@ -26,11 +31,29 @@ export default function VerseCard({
     : currentSlide.yog_name;
 
   return (
-    <div className="max-w-2xl w-full text-center space-y-4 pointer-events-none pt-10">
+    <div className="max-w-2xl w-full text-center space-y-4 sm:space-y-5 pointer-events-none my-auto">
+      {isChapterIntro && chapterImgSrc && (
+        <div className="relative w-full max-w-md mx-auto aspect-video rounded-2xl overflow-hidden border border-amber-400/30 shadow-2xl shadow-amber-950/40 bg-slate-900">
+          <Image
+            src={chapterImgSrc}
+            alt={`${currentSlide.chapter_name ?? "অধ্যায়"} — ${currentSlide.yog_name ?? "শ্রীমদ্ভগবদ্গীতা"}`}
+            fill
+            sizes="(max-width: 640px) 92vw, 448px"
+            priority
+            unoptimized={chapterImgSrc.endsWith(".svg")}
+            className="object-cover"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-x-0 bottom-0 h-12 bg-linear-to-t from-slate-950/75 to-transparent"
+          />
+        </div>
+      )}
+
       {/* Top Badge */}
       <div className="flex flex-col  text-amber-100 ">
         <p className="font-semibold text-3xl md:text-4xl">{badgePrimary}</p>
-        {badgeSecondary && <p className="font-semibold text-2xl md:text-3xl">{badgeSecondary}</p>}
+        {badgeSecondary && verseNumber && <p className="font-semibold text-2xl md:text-3xl">{badgeSecondary}</p>}
         {verseNumber && <p className="text-xl md:text-2xl mt-2">শ্লোক {toBanglaDigits(verseNumber)}</p>}
       </div>
 

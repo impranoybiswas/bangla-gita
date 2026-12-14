@@ -1,0 +1,114 @@
+<!-- Chapter 11: Vishvarupa Darshana Yoga -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d24"/>
+      <stop offset="50%" stop-color="#17194a"/>
+      <stop offset="100%" stop-color="#0b1026"/>
+    </linearGradient>
+    <radialGradient id="auraGold" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#d97706" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#090d24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="softGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <circle cx="83" cy="54" r="0.9" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="280" cy="167" r="1.6" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="477" cy="280" r="2.3" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="674" cy="393" r="0.9" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="871" cy="66" r="1.6" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="1068" cy="179" r="2.3" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="45" cy="292" r="0.9" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="242" cy="405" r="1.6" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="439" cy="78" r="2.3" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="636" cy="191" r="0.9" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="833" cy="304" r="1.6" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="1030" cy="417" r="2.3" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="1227" cy="90" r="0.9" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="204" cy="203" r="1.6" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="401" cy="316" r="2.3" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="598" cy="429" r="0.9" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="795" cy="102" r="1.6" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="992" cy="215" r="2.3" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="1189" cy="328" r="0.9" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="166" cy="441" r="1.6" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="363" cy="114" r="2.3" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="560" cy="227" r="0.9" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="757" cy="340" r="1.6" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="954" cy="453" r="2.3" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="1151" cy="126" r="0.9" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="128" cy="239" r="1.6" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="325" cy="352" r="2.3" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="522" cy="25" r="0.9" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="719" cy="138" r="1.6" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="916" cy="251" r="2.3" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="1113" cy="364" r="0.9" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="90" cy="37" r="1.6" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="287" cy="150" r="2.3" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="484" cy="263" r="0.9" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="681" cy="376" r="1.6" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="878" cy="49" r="2.3" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="1075" cy="162" r="0.9" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="52" cy="275" r="1.6" fill="#fef3c7" opacity="0.58"/>
+  <circle cx="249" cy="388" r="2.3" fill="#fef3c7" opacity="0.72"/>
+  <circle cx="446" cy="61" r="0.9" fill="#fef3c7" opacity="0.86"/>
+  <circle cx="643" cy="174" r="1.6" fill="#fef3c7" opacity="0.30"/>
+  <circle cx="840" cy="287" r="2.3" fill="#fef3c7" opacity="0.44"/>
+  <circle cx="640" cy="340" r="320" fill="url(#auraGold)"/>
+  <g stroke="url(#goldGrad)" fill="none" opacity="0.75">
+    <line x1="755.0" y1="340.0" x2="930.0" y2="340.0" stroke-width="2.5"/>
+    <line x1="751.1" y1="369.8" x2="920.1" y2="415.1" stroke-width="1.2"/>
+    <line x1="739.6" y1="397.5" x2="891.1" y2="485.0" stroke-width="2.5"/>
+    <line x1="721.3" y1="421.3" x2="845.1" y2="545.1" stroke-width="1.2"/>
+    <line x1="697.5" y1="439.6" x2="785.0" y2="591.1" stroke-width="2.5"/>
+    <line x1="669.8" y1="451.1" x2="715.1" y2="620.1" stroke-width="1.2"/>
+    <line x1="640.0" y1="455.0" x2="640.0" y2="630.0" stroke-width="2.5"/>
+    <line x1="610.2" y1="451.1" x2="564.9" y2="620.1" stroke-width="1.2"/>
+    <line x1="582.5" y1="439.6" x2="495.0" y2="591.1" stroke-width="2.5"/>
+    <line x1="558.7" y1="421.3" x2="434.9" y2="545.1" stroke-width="1.2"/>
+    <line x1="540.4" y1="397.5" x2="388.9" y2="485.0" stroke-width="2.5"/>
+    <line x1="528.9" y1="369.8" x2="359.9" y2="415.1" stroke-width="1.2"/>
+    <line x1="525.0" y1="340.0" x2="350.0" y2="340.0" stroke-width="2.5"/>
+    <line x1="528.9" y1="310.2" x2="359.9" y2="264.9" stroke-width="1.2"/>
+    <line x1="540.4" y1="282.5" x2="388.9" y2="195.0" stroke-width="2.5"/>
+    <line x1="558.7" y1="258.7" x2="434.9" y2="134.9" stroke-width="1.2"/>
+    <line x1="582.5" y1="240.4" x2="495.0" y2="88.9" stroke-width="2.5"/>
+    <line x1="610.2" y1="228.9" x2="564.9" y2="59.9" stroke-width="1.2"/>
+    <line x1="640.0" y1="225.0" x2="640.0" y2="50.0" stroke-width="2.5"/>
+    <line x1="669.8" y1="228.9" x2="715.1" y2="59.9" stroke-width="1.2"/>
+    <line x1="697.5" y1="240.4" x2="785.0" y2="88.9" stroke-width="2.5"/>
+    <line x1="721.3" y1="258.7" x2="845.1" y2="134.9" stroke-width="1.2"/>
+    <line x1="739.6" y1="282.5" x2="891.1" y2="195.0" stroke-width="2.5"/>
+    <line x1="751.1" y1="310.2" x2="920.1" y2="264.9" stroke-width="1.2"/>
+  </g>
+  <circle cx="640" cy="340" r="215" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-dasharray="10 8" opacity="0.7"/>
+  <circle cx="640" cy="340" r="160" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.85" filter="url(#glow)"/>
+  <circle cx="640" cy="340" r="95" fill="url(#auraGold)" stroke="#fef3c7" stroke-width="2.5"/>
+  <!-- Cosmic lotus mandala -->
+  <g transform="translate(640,340)" fill="url(#goldGrad)" opacity="0.9">
+    <path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(0)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(30)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(60)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(90)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(120)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(150)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(180)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(210)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(240)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(270)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(300)" opacity="0.75"/><path d="M0,-18 C14,-52 14,-82 0,-105 C-14,-82 -14,-52 0,-18 Z" transform="rotate(330)" opacity="0.75"/>
+    <circle cx="0" cy="0" r="32" fill="#fef3c7" filter="url(#glow)"/>
+  </g>
+  <!-- Orbiting celestial spheres -->
+  <circle cx="425" cy="285" r="14" fill="url(#goldGrad)" opacity="0.85"/>
+  <circle cx="855" cy="270" r="18" fill="url(#goldGrad)" opacity="0.8"/>
+  <circle cx="490" cy="480" r="11" fill="#fde68a" opacity="0.75"/>
+  <circle cx="795" cy="470" r="13" fill="#fde68a" opacity="0.75"/>
+  <path d="M0,620 Q320,560 640,610 T1280,590 L1280,720 L0,720 Z" fill="#070a1c" opacity="0.85"/>
+</svg>
