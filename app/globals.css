@@ -1,123 +1,24 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
-  --bg-parchment: #fdf8f5;
-  --bg-card: #fffdf9;
-  --bg-subtle: #f6ede4;
-  --text-charcoal: #1f1f1f;
-  --text-muted: #5c5049;
-  --accent-maroon: #5c1916;
-  --accent-maroon-hover: #74221e;
-  --accent-gold: #c59b27;
-  --accent-gold-soft: #f5ebd0;
-  --border-warm: #e8dcd0;
-}
-
-.dark {
-  --bg-parchment: #130f0d;
-  --bg-card: #1c1613;
-  --bg-subtle: #251d19;
-  --text-charcoal: #f3ebe2;
-  --text-muted: #bcaea1;
-  --accent-maroon: #a93b35;
-  --accent-maroon-hover: #be4841;
-  --accent-gold: #dfb64f;
-  --accent-gold-soft: #312617;
-  --border-warm: #332924;
+  --background: #020617;
+  --foreground: #f8fafc;
 }
 
 @theme inline {
-  --color-parchment: var(--bg-parchment);
-  --color-card: var(--bg-card);
-  --color-subtle: var(--bg-subtle);
-  --color-charcoal: var(--text-charcoal);
-  --color-muted: var(--text-muted);
-  --color-maroon: var(--accent-maroon);
-  --color-maroon-hover: var(--accent-maroon-hover);
-  --color-gold: var(--accent-gold);
-  --color-gold-soft: var(--accent-gold-soft);
-  --color-border-warm: var(--border-warm);
-
-  --font-bengali-serif: var(--font-noto-serif-bengali), "Noto Serif Bengali", Georgia, serif;
-  --font-bengali-sans: var(--font-hind-siliguri), "Hind Siliguri", system-ui, sans-serif;
-  --font-devanagari: var(--font-noto-serif-devanagari), "Noto Serif Devanagari", serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
 }
 
 html {
   scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
-  background-color: var(--bg-parchment);
-  color: var(--text-charcoal);
-  font-family: var(--font-bengali-sans);
-  transition: background-color 0.25s ease, color 0.25s ease;
-  -webkit-font-smoothing: antialiased;
-}
-
-.font-devanagari {
-  font-family: var(--font-devanagari);
-}
-
-.font-bengali-serif {
-  font-family: var(--font-bengali-serif);
-}
-
-.font-bengali-sans {
-  font-family: var(--font-bengali-sans);
-}
-
-/* Sacred golden radial glow for hero & active cards */
-.sacred-radial-glow {
-  background: radial-gradient(
-    circle at 50% 42%,
-    rgba(197, 155, 39, 0.28) 0%,
-    rgba(197, 155, 39, 0.1) 42%,
-    transparent 74%
-  );
-}
-
-.dark .sacred-radial-glow {
-  background: radial-gradient(
-    circle at 50% 42%,
-    rgba(223, 182, 79, 0.24) 0%,
-    rgba(169, 59, 53, 0.12) 48%,
-    transparent 76%
-  );
-}
-
-/* Custom subtle scrollbars */
-.sacred-scroll::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-.sacred-scroll::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.sacred-scroll::-webkit-scrollbar-thumb {
-  background-color: rgba(197, 155, 39, 0.35);
-  border-radius: 9999px;
-}
-
-.sacred-scroll::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(92, 25, 22, 0.5);
-}
-
-@keyframes shlokaFadeSlide {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-shloka-enter {
-  animation: shlokaFadeSlide 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), "Noto Sans Bengali", "SolaimanLipi", system-ui, -apple-system, sans-serif;
 }
