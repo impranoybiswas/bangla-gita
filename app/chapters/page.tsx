@@ -1,32 +1,11 @@
 "use client";
 
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import { BookOpen, ChevronRight, Search, Sparkles } from "lucide-react";
 import { VERSES_DATA } from "@/data/versesData";
 import { toBanglaDigits } from "@/lib/format";
-
-const STORAGE_KEY = "last_verse_id";
-
-const emptySubscribe = () => () => {};
-function useLastSavedSlide() {
-  const savedId = useSyncExternalStore(
-    emptySubscribe,
-    () => {
-      try {
-        return localStorage.getItem(STORAGE_KEY);
-      } catch {
-        return null;
-      }
-    },
-    () => null
-  );
-
-  return useMemo(() => {
-    if (!savedId) return null;
-    return VERSES_DATA.find((item) => item.id === savedId) ?? null;
-  }, [savedId]);
-}
+import { useLastSavedSlide } from "@/lib/useLastSavedSlide";
 
 export default function ChaptersPage() {
   const [query, setQuery] = useState("");
@@ -72,7 +51,7 @@ export default function ChaptersPage() {
         {/* Resume reading card */}
         {lastSlide && (
           <Link
-            href={`/?id=${lastSlide.id}`}
+            href={`/verses?id=${lastSlide.id}`}
             className="flex items-center justify-between gap-3 p-4 rounded-2xl bg-amber-500/10 hover:bg-amber-500/15 border border-amber-400/30 transition group"
           >
             <div className="flex items-center gap-3 min-w-0">
@@ -119,7 +98,7 @@ export default function ChaptersPage() {
             {filteredChapters.map((ch) => (
               <Link
                 key={ch.id}
-                href={`/?id=${ch.id}`}
+                href={`/verses?id=${ch.id}`}
                 className="flex flex-col justify-between gap-3 p-4 sm:p-5 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] active:scale-[0.99] border border-white/10 hover:border-amber-400/35 transition group"
               >
                 <div className="space-y-2">

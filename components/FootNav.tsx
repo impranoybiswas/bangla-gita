@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, Layers, Sparkles } from "lucide-react";
+import { BookOpen, Home, Layers, Sparkles } from "lucide-react";
 
 const NAV_ITEMS = [
-  { href: "/", label: "শ্লোক", icon: BookOpen },
+  { href: "/", label: "হোম", icon: Home },
+  { href: "/verses", label: "শ্লোক", icon: BookOpen },
   { href: "/chapters", label: "অধ্যায়", icon: Layers },
   { href: "/nobility", label: "মাহাত্ম্য", icon: Sparkles },
 ] as const;
@@ -18,7 +19,7 @@ export default function FootNav() {
       aria-label="প্রধান নেভিগেশন"
       className="fixed bottom-0 inset-x-0 bg-slate-950/85 backdrop-blur-md z-50 border-t border-white/10 pb-[env(safe-area-inset-bottom)]"
     >
-      <div className="max-w-2xl mx-auto grid grid-cols-3 h-16">
+      <div className="max-w-2xl mx-auto grid grid-cols-4 h-16">
         {NAV_ITEMS.map(({ href, label, icon: Icon }) => {
           const isActive =
             href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -37,7 +38,7 @@ export default function FootNav() {
               {isActive && (
                 <span
                   aria-hidden="true"
-                  className="absolute top-0 w-10 h-0.5 rounded-full bg-amber-400"
+                  className="absolute top-0 w-9 h-0.5 rounded-full bg-amber-400"
                 />
               )}
               <Icon className="w-5 h-5" />
